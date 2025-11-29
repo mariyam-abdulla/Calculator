@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display" id="display">0</div>
+
+
+        <table>
+            <tr>
+                <td><button class="btn gray" onclick="clearDisplay()">AC</button></td>
+                <td><button class="btn gray" 
+                    onclick="toggleSign()">+/-</button></td>
+                <td><button class="btn gray" onclick="percent()">%</button></td>
+                <td><button class="btn orange" onclick="appendOperator('/')">÷</button></td>
+            </tr>
+            <tr>
+                <td><button class="btn" onclick="appendNumber('7')">7</button></td>
+                <td><button class="btn" onclick="appendNumber('8')">8</button></td>
+                <td><button class="btn" onclick="appendNumber('9')">9</button></td>
+                <td><button class="btn orange" onclick="appendOperator('*')">*</button></td>
+            </tr>
+              <tr>
+                <td><button class="btn" onclick="appendNumber('4')">4</button></td>
+                <td><button class="btn" onclick="appendNumber('5')">5</button></td>
+                <td><button class="btn" onclick="appendNumber('6')">6</button></td>
+                <td><button class="btn orange" onclick="appendOperator('-')">-</button></td>
+            </tr>
+            <tr>
+                <td><button class="btn" onclick="appendNumber('1')">1</button></td>
+                <td><button class="btn" onclick="appendNumber('2')">2</button></td>
+                <td><button class="btn" onclick="appendNumber('3')">3</button></td>
+                <td><button class="btn orange" onclick="appendOperator('+')">+</button></td>
+            </tr>
+
+            <tr>
+                <td><button class="btn" onclick="appendNumber('')">🖩</button></td>
+                <td><button class="btn" onclick="appendNumber('0')">0</button></td>
+                <td><button class="btn" onclick="appendNumber('.')">.</button></td>
+                <td><button class="btn orange" onclick="calculate('=')">=</button></td>
+            </tr>
+             
+            </tr>
+        </table>
+
+
+
+
+
+    </div>
+    
+
+    <script src="calc.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
